@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+.streamlit/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python build and test artifacts
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter runtime files
+.ipynb_checkpoints/
+
+# Local IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
